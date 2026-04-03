@@ -1,0 +1,25 @@
+# Environments
+venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+*.pyo
+
+# Models
+models/*.pkl
+
+# Datasets
+# If you want to include raw data you can, but typically datasets over 50MB should be ignored
+# uncomment the below out if you want to ignore all data
+# data/raw/
+# data/processed/
+
+# Visualizations (Optional to ignore)
+# visualizations/
+
+# OS Files
+.DS_Store
+Thumbs.db
